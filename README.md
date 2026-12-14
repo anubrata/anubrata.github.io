@@ -36,6 +36,9 @@ Systems Security, Privacy, and Quality_ (July, 2025)
 * Paper on Interactive AI for Fact-Checking is accepted in [ACM CHIIR 2022](https://ai.ur.de/chiir2022/)[[arxiv](https://arxiv.org/abs/2202.08901)]
 
 ## Talks
+
+[[Recorded Talks](https://youtube.com/playlist?list=PLS7Mdtf3dqfmcii19a8HuEN3ThJvRSf3k&si=emyutvCM5zP7Pbjq)]
+
 * Towards Trustworthy AI Through Actionable and Human-Centered Interpretability
   * Schmidt Sciences, 04/08/2026
   * Fundamental AI Research (FAIR) at Meta, 01/12/2026
